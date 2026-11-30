@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@source not "../app/globals.css";
+
+@theme inline {
+  --color-nuit: #0e1a33;
+  --color-cobalt: #0066ff;
+  --color-braise: #ff6600;
+  --color-braise-fonce: #c74b00;
+  --color-brume: #e4e9f2;
+  --color-fond: #f6f8fb;
+  --color-valide: #12875b;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cobalt);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+}
